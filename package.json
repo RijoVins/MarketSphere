@@ -1,0 +1,16 @@
+{
+  "name": "marketsphere",
+  "private": true,
+  "version": "0.1.0",
+  "description": "MarketSphere — a multi-vendor e-commerce marketplace (learning project).",
+  "scripts": {
+    "install:client": "npm --prefix client install",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "preview": "npm --prefix client run preview",
+    "lint": "npm --prefix client run lint"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
